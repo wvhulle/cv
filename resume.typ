@@ -8,6 +8,7 @@
   profile-image: image("willem.jpg"),
   font: "Fira Sans",
   font-code: "FiraCode Nerd Font Mono",
+  pdf-download-path: "resume.pdf",
 )
 
 = Experience
